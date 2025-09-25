@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "description": "High-quality over-ear Bluetooth headphones with noise cancellation.",
+    "category": "Electronics",
+    "createdAt": "2025-09-25T09:00:00.000Z"
+  },
+  {
+    "name": "Organic Green Tea Pack",
+    "price": 12.5,
+    "description": "Premium organic green tea leaves for a healthy lifestyle.",
+    "category": "Groceries",
+    "createdAt": "2025-09-25T09:05:00.000Z"
+  },
+  {
+    "name": "Running Shoes – Men",
+    "price": 89.99,
+    "description": "Lightweight, comfortable running shoes with extra cushioning.",
+    "category": "Footwear",
+    "createdAt": "2025-09-25T09:10:00.000Z"
+  },
+  {
+    "name": "Stainless Steel Water Bottle",
+    "price": 18.0,
+    "description": "Eco-friendly insulated bottle that keeps drinks cold or hot for hours.",
+    "category": "Accessories",
+    "createdAt": "2025-09-25T09:15:00.000Z"
+  },
+  {
+    "name": "Smart Fitness Watch",
+    "price": 129.99,
+    "description": "Track your health metrics and workouts with this waterproof fitness watch.",
+    "category": "Electronics",
+    "createdAt": "2025-09-25T09:20:00.000Z"
+  },
+  {
+    "name": "Leather Wallet",
+    "price": 25.0,
+    "description": "Genuine leather wallet with multiple card slots and coin pocket.",
+    "category": "Accessories",
+    "createdAt": "2025-09-25T09:25:00.000Z"
+  },
+  {
+    "name": "Yoga Mat",
+    "price": 22.5,
+    "description": "Non-slip yoga mat with extra cushioning for comfort.",
+    "category": "Fitness",
+    "createdAt": "2025-09-25T09:30:00.000Z"
+  },
+  {
+    "name": "Gaming Mouse",
+    "price": 49.99,
+    "description": "Ergonomic gaming mouse with customizable DPI and RGB lighting.",
+    "category": "Electronics",
+    "createdAt": "2025-09-25T09:35:00.000Z"
+  },
+  {
+    "name": "Noise-Cancelling Earbuds",
+    "price": 79.99,
+    "description": "Compact earbuds with active noise cancellation and long battery life.",
+    "category": "Electronics",
+    "createdAt": "2025-09-25T09:40:00.000Z"
+  },
+  {
+    "name": "Desk Lamp LED",
+    "price": 32.0,
+    "description": "Adjustable LED desk lamp with touch control and dimming options.",
+    "category": "Home & Office",
+    "createdAt": "2025-09-25T09:45:00.000Z"
+  }
+]
